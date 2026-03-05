@@ -1,0 +1,105 @@
+/* GLOBAL DEFAULTS */
+* {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #1e293b;
+}
+
+QMainWindow {
+    background-color: #f0fdf4; /* Very light mint background */
+}
+
+/* SIDEBAR STYLING */
+#sidebar {
+    background-color: #064e3b; /* Deep Forest Green */
+    border-right: 1px solid #dcfce7;
+    min-width: 260px;
+}
+
+#sidebar_item {
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 4px 12px;
+    color: #a7f3d0; /* Soft Mint Text */
+    font-weight: 500;
+    font-size: 14px;
+}
+
+#sidebar_item:hover {
+    background-color: #065f46;
+    color: #ffffff;
+}
+
+#sidebar_item[active="true"] {
+    background-color: #10b981; /* Emerald Primary */
+    color: #ffffff;
+}
+
+/* CARD / CONTAINER STYLING */
+#card_frame {
+    background-color: #ffffff;
+    border: 1px solid #d1fae5;
+    border-radius: 16px;
+}
+
+/* INPUT FIELDS */
+QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #d1fae5;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 14px;
+    selection-background-color: #10b981;
+}
+
+QLineEdit:focus {
+    border: 2px solid #10b981;
+    background-color: #ffffff;
+}
+
+QLineEdit[valid="false"] {
+    border: 1px solid #ef4444;
+    background-color: #fef2f2;
+}
+
+/* PRIMARY ACTION BUTTONS */
+#primary_btn {
+    background-color: #10b981;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#primary_btn:hover {
+    background-color: #059669;
+}
+
+#primary_btn:pressed {
+    background-color: #047857;
+}
+
+#primary_btn:disabled {
+    background-color: #94a3b8;
+}
+
+/* DASHBOARD STAT CARDS */
+#stat_card {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #ffffff, stop:1 #f0fdf4);
+    border: 1px solid #d1fae5;
+    border-radius: 20px;
+}
+
+#stat_value {
+    font-size: 32px;
+    font-weight: 800;
+    color: #064e3b; /* Forest Green numbers */
+}
+
+#stat_title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #059669; /* Emerald titles */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}

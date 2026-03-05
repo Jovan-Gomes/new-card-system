@@ -1,0 +1,8 @@
+pyqt6
+supabase
+python-dotenv
+pyqtgraph
+numpy
+pytest
+pytest-qt
+pyinstaller
